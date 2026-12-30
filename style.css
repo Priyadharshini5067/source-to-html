@@ -1,0 +1,46 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Consolas, monospace;
+}
+
+pre {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.keyword {
+    color: green;
+    font-weight: bold;
+}
+
+.comment {
+    color: blue;
+}
+
+.preprocessor {
+    color: purple;
+}
+
+.header {
+    color: brown;
+}
+
+.string {
+    color: red;
+}
+
+.character {
+    color: orange;
+}
+
+.number {
+    color: darkcyan;
+}
+
+.operator {
+    color: black;
+}
+
+.identifier {
+    color: darkblue;
+}
